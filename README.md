@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-054. A circuit-board assembly used inside mo
 
 [M460](https://wardbecksystems.github.io/WBSps.ca/PAGES/M460.html) · [M460M](https://wardbecksystems.github.io/WBSps.ca/PAGES/M460M.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1974 - M460M - 14-054-02-001 - COM COM.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M460M/1974%20-%20M460M%20-%2014-054-02-001%20-%20COM%20COM.jpg)
